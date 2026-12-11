@@ -357,3 +357,13 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .zoom-fig { max-width: 560px; }
   .zoom-fig figcaption { padding-left: 0; margin-top: calc(13% + 1rem); }
 }
+
+/* ---- updates: larger dot-labels, logos on right ---- */
+.label { font-size: 0.95rem; }
+.hero-label { font-size: 1.08rem; }
+.site-nav .nav-links { margin-left: auto; }
+.site-nav .nav-logos { order: 3; margin-left: 1.2rem; margin-right: 0; padding-left: 1.2rem; }
+.site-nav .nav-toggle { order: 4; }
+@media (max-width: 860px) {
+  .site-nav .nav-logos { margin-left: auto; padding-left: 0.8rem; }
+}
